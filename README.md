@@ -25,15 +25,12 @@
    剪枝(COP)          量化              知识蒸馏          剪枝 + 量化
 ```
 
-| 子项目                   | 压缩技术                        | 模型域   | 框架             | Flask 路由                     | 当前体积 |
-| ------------------------ | ------------------------------- | -------- | ---------------- | ------------------------------ | -------- |
-| `Prune_classify_v2`    | 剪枝（COP 滤波器级）            | 图像分类 | TensorFlow/Keras | `/lighten_classify_prune`    | 14 MB    |
-| `Quantize_classify_v2` | 量化（SavedModel→TFLite）      | 图像分类 | TensorFlow/Keras | `/lighten_classify_quantize` | 4 MB     |
-| `distillation`         | 知识蒸馏（YOLO）                | 目标检测 | PyTorch          | `/lighten_classify_distill`  | 737 MB   |
-| `yolov3_mobilenet_car` | 剪枝 + 量化（YOLOv3-MobileNet） | 目标检测 | PyTorch          | `/lighten_detection_prune`   | 128 MB   |
-
-> 合计约 **0.9 GB**，绝大多数为权重 / 数据集 / 任务产物，真正的源码只占几十 MB。
-> 其中 `distillation/` 的 `weights/`（约 610 MB）与 `data/car/`（约 123 MB）已在根 `.gitignore` 中排除，推送到 GitHub 时不会包含，仓库实际源码约几十 MB。
+| 子项目                   | 压缩技术                        | 模型域   | 框架             | Flask 路由                     |
+| ------------------------ | ------------------------------- | -------- | ---------------- | ------------------------------ |
+| `Prune_classify_v2`    | 剪枝（COP 滤波器级）            | 图像分类 | TensorFlow/Keras | `/lighten_classify_prune`    |
+| `Quantize_classify_v2` | 量化（SavedModel→TFLite）      | 图像分类 | TensorFlow/Keras | `/lighten_classify_quantize` |
+| `distillation`         | 知识蒸馏（YOLO）                | 目标检测 | PyTorch          | `/lighten_classify_distill`  |
+| `yolov3_mobilenet_car` | 剪枝 + 量化（YOLOv3-MobileNet） | 目标检测 | PyTorch          | `/lighten_detection_prune`   |
 
 ### 1.1 共享脚手架的硬证据（代码级）
 
@@ -65,7 +62,7 @@
 
 ## 2. 各项目详解
 
-### 2.1 Quantize_classify_v2 
+### 2.1 Quantize_classify_v2
 
 图像分类模型的**量化服务**：把 Keras/TF `SavedModel` 转为 TFLite 量化模型，并对比体积与精度。
 
@@ -84,7 +81,7 @@
 - 网络：`networks/`（vgg11/16、resnet18/32、mobilenet_for_cifar/imagenet）+ `datasets/`（cifar10/100、imagenet）
 - 大目录：`resnet32-cifar10-model/`（13MB，训练产物）
 
-### 2.3 distillation 
+### 2.3 distillation
 
 YOLO 目标检测的**知识蒸馏**服务（蒸馏 student / teacher 网络）。
 
@@ -93,7 +90,7 @@ YOLO 目标检测的**知识蒸馏**服务（蒸馏 student / teacher 网络）�
 - 大目录：`weights/`（基础权重）、`data/`（含 `car` 与 `hand` 数据集）
 - 部署模板：`package/`（与 yolov3 一致）
 
-### 2.4 yolov3_mobilenet_car 
+### 2.4 yolov3_mobilenet_car
 
 YOLOv3-MobileNet **车辆检测**的剪枝 + 量化服务（fork 自 `SpursLipu/YOLOv3-ModelCompression-MultidatasetTraining`）。
 
