@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageInfo imagingtime="" resolution="0.00" satellite="" sensor="">
+	<BaseInfo ID="" description="target detection result" name=""/>
+	<result>
+		<DetectNumber>9</DetectNumber>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>1.000</Reliability>
+			</PossibleResults>
+			<ResultID>0</ResultID>
+			<Shape>
+				<Point>35.000000, 365.000000</Point>
+				<Point>225.000000, 365.000000</Point>
+				<Point>225.000000, 445.000000</Point>
+				<Point>35.000000, 445.000000</Point>
+				<Point>35.000000, 365.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>1.000</Reliability>
+			</PossibleResults>
+			<ResultID>1</ResultID>
+			<Shape>
+				<Point>512.000000, 337.000000</Point>
+				<Point>637.000000, 337.000000</Point>
+				<Point>637.000000, 403.000000</Point>
+				<Point>512.000000, 403.000000</Point>
+				<Point>512.000000, 337.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>1.000</Reliability>
+			</PossibleResults>
+			<ResultID>2</ResultID>
+			<Shape>
+				<Point>34.000000, 285.000000</Point>
+				<Point>177.000000, 285.000000</Point>
+				<Point>177.000000, 349.000000</Point>
+				<Point>34.000000, 349.000000</Point>
+				<Point>34.000000, 285.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>0.999</Reliability>
+			</PossibleResults>
+			<ResultID>3</ResultID>
+			<Shape>
+				<Point>0.000000, 101.000000</Point>
+				<Point>83.000000, 101.000000</Point>
+				<Point>83.000000, 151.000000</Point>
+				<Point>0.000000, 151.000000</Point>
+				<Point>0.000000, 101.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>0.999</Reliability>
+			</PossibleResults>
+			<ResultID>4</ResultID>
+			<Shape>
+				<Point>541.000000, 592.000000</Point>
+				<Point>683.000000, 592.000000</Point>
+				<Point>683.000000, 661.000000</Point>
+				<Point>541.000000, 661.000000</Point>
+				<Point>541.000000, 592.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>0.998</Reliability>
+			</PossibleResults>
+			<ResultID>5</ResultID>
+			<Shape>
+				<Point>393.000000, 603.000000</Point>
+				<Point>524.000000, 603.000000</Point>
+				<Point>524.000000, 667.000000</Point>
+				<Point>393.000000, 667.000000</Point>
+				<Point>393.000000, 603.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>0.997</Reliability>
+			</PossibleResults>
+			<ResultID>6</ResultID>
+			<Shape>
+				<Point>923.000000, 631.000000</Point>
+				<Point>1059.000000, 631.000000</Point>
+				<Point>1059.000000, 719.000000</Point>
+				<Point>923.000000, 719.000000</Point>
+				<Point>923.000000, 631.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>0.956</Reliability>
+			</PossibleResults>
+			<ResultID>7</ResultID>
+			<Shape>
+				<Point>873.000000, 448.000000</Point>
+				<Point>1008.000000, 448.000000</Point>
+				<Point>1008.000000, 522.000000</Point>
+				<Point>873.000000, 522.000000</Point>
+				<Point>873.000000, 448.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+		<DetectResult>
+			<PossibleResults>
+				<Type>car</Type>
+				<Reliability>0.921</Reliability>
+			</PossibleResults>
+			<ResultID>8</ResultID>
+			<Shape>
+				<Point>371.000000, 415.000000</Point>
+				<Point>515.000000, 415.000000</Point>
+				<Point>515.000000, 478.000000</Point>
+				<Point>371.000000, 478.000000</Point>
+				<Point>371.000000, 415.000000</Point>
+			</Shape>
+			<Location>unknown</Location>
+			<CenterLonLat>0.000000, 0.000000</CenterLonLat>
+			<Length>0</Length>
+			<Width>0</Width>
+			<Area>0</Area>
+			<Angle>0</Angle>
+			<Probability>1.0</Probability>
+			<ResultImagePath> </ResultImagePath>
+			<ValidationName> </ValidationName>
+		</DetectResult>
+	</result>
+</ImageInfo>

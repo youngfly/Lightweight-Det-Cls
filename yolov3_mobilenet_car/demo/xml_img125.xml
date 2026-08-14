@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Params>
+  <InputImage>..\samples\img125.jpg</InputImage>
+  <OutputXml>..\samples\img125.xml</OutputXml>
+</Params>

@@ -1,0 +1,7 @@
+﻿quantization.py里的 Quantizer 继承了Algorithm类，实现模型的量化和测试信息输出。
+quantize_model.py定义了模型量化的函数
+model_test.py定义了heavy_model和light_model的测试函数
+model.py定义了加载模型并训练的函数
+
+
+pre_model.py用于生成初始pb文件保存在Model中，方便以后调用

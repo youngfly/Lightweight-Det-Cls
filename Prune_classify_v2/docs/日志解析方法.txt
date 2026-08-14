@@ -1,0 +1,32 @@
+参考 parse_log() 里面的 task_info,
+
+解析 xxx.log.txt后， 返回信息为：
+
+array([n, 5]):
+
+对应的内容：(如果有些变量在txt里面没有，就去掉。)
+【step  epoch loss  accuracy  task_progress】
+
+
+eg:
+
+lines = log_txt.readlines()
+
+for line in lines:
+	step  epoch loss  accuracy  task_progress = line
+
+.......
+
+
+task_info = np.array(
+  [
+	....
+	[5000, 12, 1.0333, 0.5890, 0.1],
+	[5010, 12, 1.0333, 0.5890, 0.2],
+	[5020, 12, 1.0333, 0.5890, 0.3],
+	....
+
+  ]
+ )
+ 
+return task_info

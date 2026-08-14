@@ -1,0 +1,4 @@
+app_id : 1058902
+app_key : 72e249bd28f4c199aee6f5952cf503a1b3537a5a1eb2f675a2d71a1f1ca69ad2
+device : /dev/ttyTHS2
+baudrate : 230400

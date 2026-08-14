@@ -1,0 +1,31 @@
+# ===== 共享脚手架无关的运行期产物与元数据 =====
+.idea/
+__pycache__/
+*.pyc
+*.bak
+
+# ===== WorkBuddy 本地记忆（含敏感凭据，绝不入库）=====
+.workbuddy/
+
+# ===== 各项目大体积运行时数据（可经脚本/接口重建，不纳入版本管理） =====
+
+# Quantize_classify_v2
+Quantize_classify_v2/Model/
+Quantize_classify_v2/cache/
+
+# Prune_classify_v2
+Prune_classify_v2/resnet32-cifar10-model/
+Prune_classify_v2/cache/
+
+# distillation（权重与数据集体积大，已按要求忽略）
+distillation/weights/
+distillation/data/car/
+distillation/Tasks/
+distillation/runs/
+
+# yolov3_mobilenet_car
+yolov3_mobilenet_car/Tasks/
+yolov3_mobilenet_car/runs/
+yolov3_mobilenet_car/weights/
+yolov3_mobilenet_car/data/car/images/
+yolov3_mobilenet_car/data/car/labels/
